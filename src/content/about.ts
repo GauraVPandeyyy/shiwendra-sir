@@ -73,8 +73,8 @@ export const aboutStory: Chapter[] = [
     ],
     paragraphs: [
       [
-        "हरचंदपुर विधानसभा 179, रायबरेली से बसपा प्रभारी/प्रत्याशी के रूप में शिवेन्द्र कुमार शुक्ला की राजनीतिक भूमिका क्षेत्र की जरूरतों और जनता के अनुभव को केंद्र में रखती है। सड़क, सिंचाई, स्वास्थ्य, शिक्षा, रोजगार और जनसमस्या—ये केवल चुनावी शीर्षक नहीं, परिवारों की रोजमर्रा की जिंदगी को प्रभावित करने वाले विषय हैं। इसलिए उनकी सार्वजनिक दिशा स्थानीय संवाद, सेवा तक पहुँच और नागरिक की बात को सुनने की व्यवस्था को विकास की चर्चा से जोड़ती है।",
-        "As the BSP In-charge / Candidate for Harchandpur in Rae Bareli, Shiwendra’s political role centres the needs of the constituency and the experiences of its people. Roads, irrigation, healthcare, education, employment and civic concerns are not merely campaign headings; they shape everyday life. His public direction therefore connects development with local dialogue, access to services and the ability of citizens to be heard.",
+        "हरचंदपुर विधानसभा 179, रायबरेली से बसपा प्रत्याशी के रूप में शिवेन्द्र कुमार शुक्ला की राजनीतिक भूमिका क्षेत्र की जरूरतों और जनता के अनुभव को केंद्र में रखती है। सड़क, सिंचाई, स्वास्थ्य, शिक्षा, रोजगार और जनसमस्या—ये केवल चुनावी शीर्षक नहीं, परिवारों की रोजमर्रा की जिंदगी को प्रभावित करने वाले विषय हैं। इसलिए उनकी सार्वजनिक दिशा स्थानीय संवाद, सेवा तक पहुँच और नागरिक की बात को सुनने की व्यवस्था को विकास की चर्चा से जोड़ती है।",
+        "As the BSP Candidate for Harchandpur in Rae Bareli, Shiwendra’s political role centres the needs of the constituency and the experiences of its people. Roads, irrigation, healthcare, education, employment and civic concerns are not merely campaign headings; they shape everyday life. His public direction therefore connects development with local dialogue, access to services and the ability of citizens to be heard.",
       ],
       [
         "उनका मानना है कि सार्वजनिक जिम्मेदारी का अर्थ केवल समस्याओं को उठाना नहीं, बल्कि जनता के बीच रहकर उनकी बात सुनना, सही प्राथमिकताएँ तय करना और समाधान की दिशा में लगातार प्रयास करना है। भरोसा भी वहीं बनता है जहाँ संवाद नियमित हो, दृष्टिकोण स्पष्ट हो और जनहित को हर निर्णय के केंद्र में रखा जाए।",

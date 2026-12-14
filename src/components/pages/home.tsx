@@ -77,8 +77,8 @@ export function HomePage({ locale: l }: { locale: Locale }) {
                 <span className="ui-label block text-[10px] font-bold tracking-[.13em] text-gold">
                   {pick(
                     l,
-                    "बसपा प्रभारी/प्रत्याशी",
-                    "BSP IN-CHARGE / CANDIDATE",
+                    "बसपा प्रत्याशी",
+                    "BSP Candidate",
                   )}
                 </span>
                 <span className="mt-1 block font-display text-xl">
@@ -309,8 +309,8 @@ export function HomePage({ locale: l }: { locale: Locale }) {
                   >
                     {pick(
                       l,
-                      "प्रभारी/प्रत्याशी • हरचंदपुर",
-                      "In-charge / Candidate • Harchandpur",
+                      "प्रत्याशी • हरचंदपुर",
+                      "Candidate • Harchandpur",
                     )}
                   </p>
                 </div>
@@ -372,8 +372,8 @@ export function HomePage({ locale: l }: { locale: Locale }) {
               >
                 {pick(
                   l,
-                  "बहुजन समाज पार्टी के प्रभारी/प्रत्याशी के रूप में शिवेन्द्र कुमार शुक्ला हरचंदपुर के सम्मानित जनता की समस्याओं, अपेक्षाओं और विकास से जुड़ी प्राथमिकताओं को जिम्मेदार जनसंवाद के माध्यम से आगे रखने की दिशा में सक्रिय हैं। सामाजिक न्याय, समान अवसर और जनता की भागीदारी के मूल विचार के साथ उनका प्रयास ऐसा सार्वजनिक जुड़ाव विकसित करना है, जिसमें क्षेत्र की आवाज सीधे सुनी जाए और स्थानीय मुद्दों को प्रभावी ढंग से आगे रखा जाए।",
-                  "As the Bahujan Samaj Party's In-charge / Candidate for Harchandpur, Shiwendra Kumar Shukla is focused on carrying the concerns, aspirations and development priorities of local people forward through responsible public dialogue, with social justice, equal opportunity and citizen participation at the centre of that approach.",
+                  "बहुजन समाज पार्टी के प्रत्याशी के रूप में शिवेन्द्र कुमार शुक्ला हरचंदपुर के सम्मानित जनता की समस्याओं, अपेक्षाओं और विकास से जुड़ी प्राथमिकताओं को जिम्मेदार जनसंवाद के माध्यम से आगे रखने की दिशा में सक्रिय हैं। सामाजिक न्याय, समान अवसर और जनता की भागीदारी के मूल विचार के साथ उनका प्रयास ऐसा सार्वजनिक जुड़ाव विकसित करना है, जिसमें क्षेत्र की आवाज सीधे सुनी जाए और स्थानीय मुद्दों को प्रभावी ढंग से आगे रखा जाए।",
+                  "As the Bahujan Samaj Party's Candidate for Harchandpur, Shiwendra Kumar Shukla is focused on carrying the concerns, aspirations and development priorities of local people forward through responsible public dialogue, with social justice, equal opportunity and citizen participation at the centre of that approach.",
                 )}
               </p>
             </Reveal>

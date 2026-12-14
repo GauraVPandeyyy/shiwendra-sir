@@ -19,8 +19,8 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 1,
     eyebrow: [
-      "बसपा प्रभारी/प्रत्याशी • हरचंदपुर • रायबरेली",
-      "BSP In-charge / Candidate • Harchandpur • Rae Bareli",
+      "बसपा प्रत्याशी • हरचंदपुर • रायबरेली",
+      "BSP Candidate • Harchandpur • Rae Bareli",
     ],
     title: [
       "शिवेन्द्र कुमार शुक्ला की आधिकारिक वेबसाइट पर आपका स्वागत है",

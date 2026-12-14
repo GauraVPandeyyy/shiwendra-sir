@@ -61,7 +61,7 @@ export const pageNames: Record<Locale, Record<SeoPath, string>> = {
 
 const descriptions: Record<Locale, Record<SeoPath, string>> = {
   hi: {
-    "": "शिवेन्द्र कुमार शुक्ला की आधिकारिक वेबसाइट। बहुजन समाज पार्टी के प्रभारी/प्रत्याशी के रूप में हरचंदपुर, रायबरेली में जनसेवा, विकास की प्राथमिकताओं और जनसंवाद से जुड़ी जानकारी।",
+    "": "शिवेन्द्र कुमार शुक्ला की आधिकारिक वेबसाइट। बहुजन समाज पार्टी के प्रत्याशी के रूप में हरचंदपुर, रायबरेली में जनसेवा, विकास की प्राथमिकताओं और जनसंवाद से जुड़ी जानकारी।",
 
     "/about":
       "शिवेन्द्र कुमार शुक्ला का परिचय, जीवन यात्रा, लखनऊ विश्वविद्यालय से शिक्षा, सामाजिक जीवन, सार्वजनिक भूमिका तथा SAVIOR और RSMS समूहों से जुड़ी व्यावसायिक यात्रा।",
@@ -80,7 +80,7 @@ const descriptions: Record<Locale, Record<SeoPath, string>> = {
   },
 
   en: {
-    "": "Official website of Shiwendra Kumar Shukla, BSP In-charge / Candidate in Harchandpur, Rae Bareli. Explore public service, development priorities and Jan Samvad.",
+    "": "Official website of Shiwendra Kumar Shukla, BSP Candidate in Harchandpur, Rae Bareli. Explore public service, development priorities and Jan Samvad.",
 
     "/about":
       "Learn about Shiwendra Kumar Shukla, his education, personal journey, public life, business experience and association with the SAVIOR and RSMS groups.",

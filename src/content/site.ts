@@ -212,8 +212,8 @@ export const nav: Record<Locale, NavItem[]> = {
   ],
 };
 export const candidate: Bilingual = [
-  "बसपा प्रभारी/प्रत्याशी — हरचंदपुर विधानसभा क्षेत्र, रायबरेली, उत्तर प्रदेश",
-  "BSP In-charge / Candidate — Harchandpur Assembly Constituency, Rae Bareli, Uttar Pradesh",
+  "बसपा प्रत्याशी — हरचंदपुर विधानसभा क्षेत्र, रायबरेली, उत्तर प्रदेश",
+  "BSP Candidate — Harchandpur Assembly Constituency, Rae Bareli, Uttar Pradesh",
 ];
 
 export const copy = {

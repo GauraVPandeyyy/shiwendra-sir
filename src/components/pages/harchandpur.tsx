@@ -102,8 +102,8 @@ export function HarchandpurPage({ locale: l }: { locale: Locale }) {
             <p className="mt-2 max-w-lg text-sm leading-[1.8] text-white/82 sm:text-base">
               {pick(
                 l,
-                "शिवेन्द्र कुमार शुक्ला • बसपा प्रभारी/प्रत्याशी, हरचंदपुर",
-                "Shiwendra Kumar Shukla • BSP In-charge / Candidate, Harchandpur",
+                "शिवेन्द्र कुमार शुक्ला • बसपा प्रत्याशी, हरचंदपुर",
+                "Shiwendra Kumar Shukla • BSP Candidate, Harchandpur",
               )}
             </p>
             <Action light href="#priorities">

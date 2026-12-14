@@ -12,8 +12,8 @@ export const constituencyStory: Chapter[] = [
         "A meaningful development conversation for Harchandpur Vidhan Sabha 179 begins with local reality. A damaged village route, a farmer’s irrigation concern, a family’s access to a hospital, a student’s education or a young person preparing for work are different experiences of development. Rather than assuming that every place faces the same circumstances, priorities need to be understood through villages, markets and local communities themselves.",
       ],
       [
-        "बसपा प्रभारी/प्रत्याशी शिवेन्द्र कुमार शुक्ला की सार्वजनिक दिशा में जनसरोकार, सेवा तक पहुँच और नागरिक संवाद को केंद्र में रखा गया है। यह पृष्ठ क्षेत्र की हर समस्या का दावा नहीं करता; इसका उद्देश्य सात प्रमुख विकास विषयों को स्पष्ट करना है, ताकि स्थानीय लोग अपने अनुभव, जरूरत और सुझाव के साथ उस बातचीत को और ठोस बना सकें।",
-        "As the BSP In-charge / Candidate, Shiwendra Kumar Shukla places public concerns, access to services and citizen dialogue at the centre of his direction. This page does not claim to document every issue in the constituency. It identifies seven development priorities so that local residents can make the conversation more specific through their own experience, needs and suggestions.",
+        "बसपा प्रत्याशी शिवेन्द्र कुमार शुक्ला की सार्वजनिक दिशा में जनसरोकार, सेवा तक पहुँच और नागरिक संवाद को केंद्र में रखा गया है। यह पृष्ठ क्षेत्र की हर समस्या का दावा नहीं करता; इसका उद्देश्य सात प्रमुख विकास विषयों को स्पष्ट करना है, ताकि स्थानीय लोग अपने अनुभव, जरूरत और सुझाव के साथ उस बातचीत को और ठोस बना सकें।",
+        "As the BSP Candidate, Shiwendra Kumar Shukla places public concerns, access to services and citizen dialogue at the centre of his direction. This page does not claim to document every issue in the constituency. It identifies seven development priorities so that local residents can make the conversation more specific through their own experience, needs and suggestions.",
       ],
     ],
   },

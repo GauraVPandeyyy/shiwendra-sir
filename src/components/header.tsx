@@ -352,8 +352,8 @@ export function Header({ locale }: { locale: Locale }) {
           >
             {pick(
               locale,
-              "बसपा प्रभारी/प्रत्याशी • हरचंदपुर • रायबरेली",
-              "BSP In-charge / Candidate • Harchandpur • Rae Bareli",
+              "बसपा प्रत्याशी • हरचंदपुर • रायबरेली",
+              "BSP Candidate • Harchandpur • Rae Bareli",
             )}
           </p>
 
